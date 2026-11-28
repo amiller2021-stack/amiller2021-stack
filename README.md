@@ -7,6 +7,7 @@ I focus on post-training smaller, specialized models for high-precision discipli
 * **[`anvil-renyi-lora`](https://github.com/amiller2021-stack/anvil-renyi-lora)** — Standalone PyTorch modules for 3-step Newton–Schulz polar LoRA updates, SVD-free Rényi-2 effective-rank regularization (`r × r` Gram formulation), and FP32 weight-soup (`W_soup`) multi-trajectory merging.
 * **[`hidden-state-aux-calibrator`](https://github.com/amiller2021-stack/hidden-state-aux-calibrator)** — Hidden-state extraction and lightweight auxiliary predictor calibration against locked checkpoints for reasoning-halting control, speculative transition scoring, and intermediate-layer probing.
 * **[`rlvr-action-verifier`](https://github.com/amiller2021-stack/rlvr-action-verifier)** — Deterministic action-log vs. transcript parity auditor, mechanical tool-output compactor, and exact arithmetic/date verifiers built for RLVR and post-training evaluation loops.
+* **[`halo-posttrain-recipes`](https://github.com/amiller2021-stack/halo-posttrain-recipes)** — Offline-validated SFT, MTP, and Online GRPO (RLVR) starter configs for `whitecircle/halo` targeting NVIDIA Nemotron 3.5 and Google Gemma 4 on law, finance, and banking tasks.
 
 #### Core Focus
 * **Domain-Specialized Small Models (Law, Finance & Banking):** Curating weighted, multi-priority domain corpora (~200M tokens) and running continual post-training on compact Qwen-family models (1.5B–2B class) for dense document extraction, contract/regulatory reasoning, and financial analysis.
